@@ -7,12 +7,12 @@
  */
 
 window.INVITATION_CONFIG = {
-  pageTitle: "Undangan Tasyakuran — Miftahudin, S.Hi. & Sufinah, S.Pd.",
+  pageTitle: "Undangan Tasyakuran — Miftahudin, S.HI. & Sufinah, S.Pd.",
   labelAtas: "Tasyakuran Rumah Baru",
   mainHeading: "Undangan Tasyakuran",
 
   hosts: {
-    first: "Miftahudin, S.Hi.",
+    first: "Miftahudin, S.HI.",
     second: "Sufinah, S.Pd.",
     connector: "&",
   },
@@ -23,7 +23,7 @@ window.INVITATION_CONFIG = {
     bismillah: "بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ",
     salutation: "Assalamu'alaikum Wr. Wb.",
     opening:
-      "Sebagai ungkapan rasa syukur atas rahmat dan karunia Allah SWT yang telah memberikan kami tempat tinggal yang baru, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir pada acara Tasyakuran kami.",
+      "Merupakan suatu kebahagiaan bagi kami apabila Bapak/Ibu/Saudara(i) dapat hadir dan turut mendoakan agar Rumah ini diberikan Keberkahan, Kententraman, Kesehatan, dan Kebahagiaan bagi seluruh Penghuninya.",
   },
 
   event: {
@@ -60,8 +60,8 @@ window.INVITATION_CONFIG = {
   },
 
   contact: {
-    whatsappNumber: "6282291205589",
-    displayPhone: "0822-9120-5589",
+    whatsappNumber: "6285241893314",
+    displayPhone: "0852-4189-3314",
   },
 
   audio: {

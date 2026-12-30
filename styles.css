@@ -1,12 +1,18 @@
 :root {
-  --sage: #8a9a86;
-  --darksage: #5a6857;
-  --gold: #c5a059;
-  --lightbg: #f9f9f6;
-  --terracotta: #d48a73;
-  --ink: #2c2f2b;
-  --muted: #5f655d;
-  --border-soft: rgba(138, 154, 134, 0.3);
+  --sage: #6b7f64;
+  --darksage: #3f523b;
+  --forest: #2e3b2b;
+  --gold: #7f5f2b;
+  --gold-light: #e2c896;
+  --lightbg: #f4f1ea;
+  --surface: #faf8f3;
+  --surface-alt: #e8e3d6;
+  --terracotta: #b8684d;
+  --ink: #2a3328;
+  --muted: #556152;
+  --border-soft: #cfd4c7;
+  --border-accent: #c5b492;
+  --text-on-dark: #f2efe8;
   --font-sans: "Poppins", system-ui, -apple-system, sans-serif;
   --font-serif: "Playfair Display", Georgia, serif;
   --font-script: "Great Vibes", cursive;
@@ -27,8 +33,8 @@ html {
 body {
   margin: 0;
   min-height: 100vh;
-  background-color: #f3f4f6;
-  color: #1f2937;
+  background-color: var(--surface-alt);
+  color: var(--ink);
   font-family: var(--font-sans);
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
@@ -50,13 +56,7 @@ body.locked {
 /* Pola Background Floral / Dot Halus */
 .floral-bg {
   background-color: var(--lightbg);
-  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%238a9a86' fill-opacity='0.06' fill-rule='evenodd'/%3E%3C/svg%3E");
-}
-
-/* Efek Glow Mewah */
-.glow-text {
-  text-shadow: 0 0 12px rgba(197, 160, 89, 0.7), 0 0 25px rgba(197, 160, 89, 0.5);
-  letter-spacing: 0.05em;
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M11 18c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm48 25c3.866 0 7-3.134 7-7s-3.134-7-7-7-7 3.134-7 7 3.134 7 7 7zm-43-7c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm63 31c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM34 90c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zm56-76c1.657 0 3-1.343 3-3s-1.343-3-3-3-3 1.343-3 3 1.343 3 3 3zM12 86c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm28-65c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm23-11c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-6 60c2.21 0 4-1.79 4-4s-1.79-4-4-4-4 1.79-4 4 1.79 4 4 4zm29 22c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zM32 63c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm57-13c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 2.24-5 5 2.24 5 5 5zm-9-21c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM60 91c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM35 41c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2zM12 60c1.105 0 2-.895 2-2s-.895-2-2-2-2 .895-2 2 .895 2 2 2z' fill='%236b7f64' fill-opacity='0.07' fill-rule='evenodd'/%3E%3C/svg%3E");
 }
 
 /* Animasi Masuk & Scroll Reveal */
@@ -118,10 +118,9 @@ body.locked {
   padding: 0;
   border-radius: 50%;
   border: 1.5px solid var(--gold);
-  background: rgba(255, 255, 255, 0.88);
-  backdrop-filter: blur(6px);
+  background: var(--surface);
   color: var(--gold);
-  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.16);
+  box-shadow: 0 10px 24px rgba(46, 59, 43, 0.18);
   display: grid;
   place-items: center;
   cursor: pointer;
@@ -168,9 +167,9 @@ body.locked {
   max-width: 512px;
   padding: 40px 28px 36px;
   border-radius: 28px;
-  background: rgba(255, 255, 255, 0.96);
-  border: 2px solid rgba(197, 160, 89, 0.42);
-  box-shadow: 0 24px 60px rgba(90, 104, 87, 0.18);
+  background: var(--surface);
+  border: 2px solid var(--border-accent);
+  box-shadow: 0 20px 48px rgba(46, 59, 43, 0.16);
   position: relative;
   overflow: hidden;
 }
@@ -369,9 +368,9 @@ body.locked {
   width: 100%;
   padding: 32px 26px;
   border-radius: 26px;
-  background: rgba(255, 255, 255, 0.96);
+  background: var(--surface);
   border: 1px solid var(--border-soft);
-  box-shadow: 0 16px 36px rgba(138, 154, 134, 0.2);
+  box-shadow: 0 14px 32px rgba(46, 59, 43, 0.12);
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -422,21 +421,21 @@ body.locked {
   margin: 4px 0 0;
   font-size: 16.5px;
   font-weight: 500;
-  color: #4b5563;
+  color: var(--muted);
 }
 
 .time-block {
   margin-bottom: 22px;
   padding: 13px 8px;
-  border-top: 1px solid #eceee9;
-  border-bottom: 1px solid #eceee9;
+  border-top: 1px solid var(--border-soft);
+  border-bottom: 1px solid var(--border-soft);
 }
 
 .time-text {
   margin: 0;
   font-size: 16px;
   font-weight: 700;
-  color: #1f2937;
+  color: var(--ink);
 }
 
 .pin-icon {
@@ -458,7 +457,7 @@ body.locked {
   font-size: 14px;
   font-weight: 500;
   line-height: 1.7;
-  color: #4b5563;
+  color: var(--muted);
 }
 
 /* Peta */
@@ -469,8 +468,8 @@ body.locked {
   min-height: 280px;
   border-radius: 18px;
   overflow: hidden;
-  border: 1px solid rgba(138, 154, 134, 0.25);
-  background: #eceee8;
+  border: 1px solid var(--border-soft);
+  background: var(--surface-alt);
 }
 
 .map-box iframe {
@@ -490,12 +489,12 @@ body.locked {
   padding: 12px 28px;
   border-radius: 999px;
   border: 2px solid var(--darksage);
-  background: #fff;
+  background: var(--surface);
   color: var(--darksage);
   font-size: 14px;
   font-weight: 700;
   text-decoration: none;
-  box-shadow: 0 4px 12px rgba(90, 104, 87, 0.12);
+  box-shadow: 0 4px 12px rgba(46, 59, 43, 0.12);
   transition: background-color 0.25s ease, color 0.25s ease;
 }
 
@@ -522,7 +521,7 @@ body.locked {
   font-size: 15px;
   font-weight: 500;
   line-height: 1.75;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--text-on-dark);
 }
 
 .closing-copy p {
@@ -544,13 +543,13 @@ body.locked {
   font-size: clamp(3.1rem, 9vw, 4.5rem);
   font-weight: 400;
   line-height: 1.15;
-  color: var(--gold);
+  color: var(--gold-light);
 }
 
 .closing-salutation {
   margin: 0;
   font-size: 15px;
-  color: rgba(255, 255, 255, 0.92);
+  color: var(--text-on-dark);
 }
 
 .closing-hosts-block {
@@ -561,7 +560,7 @@ body.locked {
   margin: 0 0 12px;
   font-size: 15px;
   font-weight: 500;
-  color: rgba(255, 255, 255, 0.9);
+  color: var(--text-on-dark);
 }
 
 .closing-hosts {
@@ -577,20 +576,20 @@ body.locked {
   margin: 2px 0;
   font-size: 1.55rem;
   font-weight: 400;
-  color: var(--gold);
+  color: var(--gold-light);
 }
 
 .closing-contact {
   margin: 26px 0 0;
   font-size: 13.5px;
-  color: rgba(255, 255, 255, 0.85);
+  color: var(--text-on-dark);
 }
 
 .closing-contact a {
-  color: #f4dfae;
+  color: var(--gold-light);
   font-weight: 600;
   text-decoration: none;
-  border-bottom: 1px solid rgba(244, 223, 174, 0.45);
+  border-bottom: 1px solid var(--gold-light);
 }
 
 .closing-contact a:hover {
@@ -602,8 +601,8 @@ body.locked {
 .site-footer {
   position: relative;
   z-index: 20;
-  background: #f9fafb;
-  border-top: 1px solid #e5e7eb;
+  background: var(--surface-alt);
+  border-top: 1px solid var(--border-soft);
 }
 
 .footer-text {
@@ -615,20 +614,20 @@ body.locked {
   text-align: center;
   font-size: 12px;
   font-weight: 500;
-  color: #6b7280;
+  color: var(--muted);
   letter-spacing: 0.03em;
 }
 
 .footer-credit {
   font-size: 10.5px;
   font-weight: 400;
-  color: #9ca3af;
+  color: var(--muted);
 }
 
 .footer-bar {
   height: 6px;
   width: 100%;
-  background: #2d3139;
+  background: var(--forest);
 }
 
 /* Responsif */
