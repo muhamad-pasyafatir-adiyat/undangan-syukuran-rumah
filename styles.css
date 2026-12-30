@@ -639,6 +639,11 @@ body.has-draft-banner .cover {
   max-width: 280px;
 }
 
+.schedule-single {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
 .timeline {
   list-style: none;
   margin: 0;
