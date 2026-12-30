@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Undangan Syukuran Rumah — Miftahudin, S.H. &amp; Sufina, S.Pd.</title>
+  <meta name="description" content="Undangan Tasyakuran Rumah Baru Miftahudin, S.H. &amp; Sufina, S.Pd. — Sabtu, 23 Januari 2027 pukul 16.00 WITA di Perumahan Royal Spring, Cluster Crystal Spring Blok D5 No. 22, Samata, Gowa." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Undangan Syukuran Rumah — Miftahudin, S.H. &amp; Sufina, S.Pd." />
+  <meta property="og:description" content="Sabtu, 23 Januari 2027 • 16.00 WITA – Selesai | Perumahan Royal Spring, Cluster Crystal Spring Blok D5 No. 22, Samata, Gowa." />
+
+  <!-- Tipografi elegan & font Arab yang rapi (dengan fallback lokal jika offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="cover-locked">
+  <!-- Pita penanda pratinjau (hilang otomatis jika isDraftMode: false di config.js) -->
+  <div class="draft-banner" id="draftBanner" role="status" hidden>
+    <span><span id="draftBannerText">Mode pratinjau: data &amp; titik lokasi masih sementara. Ubah di</span> <code>config.js</code>.</span>
+    <button type="button" class="draft-dismiss" id="draftDismiss" aria-label="Tutup pemberitahuan">Tutup</button>
+  </div>
+
+  <!-- Sampul / Cover Undangan -->
+  <section class="cover" id="cover" aria-label="Sampul undangan">
+    <div class="cover-inner">
+      <div class="arch-frame">
+        <div class="arch-content">
+          <div class="home-emblem" aria-hidden="true">
+            <svg viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M22 58L60 24L98 58" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M32 52V94H88V52" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M51 94V72C51 67.0294 55.0294 63 60 63C64.9706 63 69 67.0294 69 72V94" stroke="currentColor" stroke-width="2"/>
+              <circle cx="60" cy="46" r="5" stroke="currentColor" stroke-width="1.8"/>
+              <path d="M16 94H104" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+              <path d="M60 12V16M39 19L42 22M81 19L78 22" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="eyebrow" data-field="labelAtas">Tasyakuran Rumah Baru</p>
+          <h1 class="cover-title" data-field="hostDisplay">Miftahudin, S.H. &amp; Sufina, S.Pd.</h1>
+          <p class="cover-date" id="coverDate">Sabtu, 23 Januari 2027</p>
+        </div>
+      </div>
+
+      <div class="guest-box">
+        <p class="guest-label">Kepada Yth.</p>
+        <p class="guest-name" id="guestName">Bapak/Ibu/Saudara/i</p>
+        <p class="guest-sub">Dengan hormat kami mengundang Anda untuk hadir</p>
+        <button type="button" class="btn btn-primary btn-open" id="openInviteBtn">
+          <span>Buka Undangan</span>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M5 12h14M13 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Konten Utama Undangan -->
+  <main class="invitation" id="invitation">
+    <!-- Navigasi Ringkas -->
+    <nav class="quick-nav" aria-label="Navigasi undangan">
+      <a href="#salam">Salam</a>
+      <a href="#jadwal">Jadwal</a>
+      <a href="#lokasi">Lokasi</a>
+      <a href="#rsvp">RSVP</a>
+    </nav>
+
+    <!-- Hero -->
+    <header class="hero section reveal" id="beranda">
+      <div class="hero-media" id="heroMedia" hidden>
+        <img id="heroImage" src="" alt="Rumah baru tuan rumah" loading="lazy" />
+      </div>
+      <div class="hero-card">
+        <div class="mini-emblem" aria-hidden="true">
+          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 31L32 13L52 31" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M18 28V51H46V28" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M27 51V39C27 36.2386 29.2386 34 32 34C34.7614 34 37 36.2386 37 39V51" stroke="currentColor" stroke-width="1.6"/>
+          </svg>
+        </div>
+        <p class="eyebrow" data-field="labelAtas">Tasyakuran Rumah Baru</p>
+        <h2 class="hero-headline" data-field="headline">Menempati Rumah Baru dengan Doa &amp; Keberkahan</h2>
+        <p class="hero-hosts" data-field="hostFullNames">Miftahudin, S.H. &amp; Sufina, S.Pd.</p>
+        <div class="divider" aria-hidden="true"><span></span></div>
+        <p class="hero-date" id="heroDateLine">Sabtu, 23 Januari 2027 &bull; 16.00 WITA – Selesai</p>
+
+        <!-- Hitung Mundur -->
+        <div class="countdown" id="countdown" aria-live="polite">
+          <div class="cd-item">
+            <strong id="cdDays">00</strong>
+            <span>Hari</span>
+          </div>
+          <div class="cd-item">
+            <strong id="cdHours">00</strong>
+            <span>Jam</span>
+          </div>
+          <div class="cd-item">
+            <strong id="cdMinutes">00</strong>
+            <span>Menit</span>
+          </div>
+          <div class="cd-item">
+            <strong id="cdSeconds">00</strong>
+            <span>Detik</span>
+          </div>
+        </div>
+        <p class="countdown-status" id="countdownStatus" hidden></p>
+
+        <div class="hero-actions">
+          <a href="#lokasi" class="btn btn-primary">Lihat Titik Lokasi</a>
+          <a href="#rsvp" class="btn btn-outline">Konfirmasi Kehadiran</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Salam Pembuka -->
+    <section class="section reveal" id="salam">
+      <div class="card card-centered">
+        <p class="eyebrow">Salam &amp; Doa</p>
+        <p class="arabic-text bismillah" data-field="bismillah" lang="ar" dir="rtl">بِسْمِ اللّٰهِ الرَّحْمٰنِ الرَّحِيْمِ</p>
+        <h3 class="salutation" data-field="salutation">Assalamu'alaikum Warahmatullahi Wabarakatuh</h3>
+        <p class="body-copy" data-field="opening"></p>
+        <blockquote class="quote-box">
+          <p class="arabic-text quote-arabic" data-field="quoteArabic" lang="ar" dir="rtl"></p>
+          <p data-field="quote"></p>
+          <cite data-field="quoteSource"></cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Detail Jadwal & Susunan Acara -->
+    <section class="section reveal" id="jadwal">
+      <div class="section-heading">
+        <p class="eyebrow">Waktu Pelaksanaan</p>
+        <h2>Jadwal &amp; Rangkaian Acara</h2>
+      </div>
+
+      <div class="schedule-grid">
+        <div class="card schedule-summary">
+          <div class="schedule-icon" aria-hidden="true">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="3" y="5" width="18" height="16" rx="2"/>
+              <path d="M16 3v4M8 3v4M3 10h18" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <p class="schedule-day" id="eventDay">Sabtu</p>
+          <p class="schedule-date" id="eventDate">23 Januari 2027</p>
+          <p class="schedule-time" id="eventTime">16.00 WITA – Selesai</p>
+          <p class="schedule-meta" id="eventDressCode">Dress code: Busana Muslim / Bebas Rapi &amp; Sopan</p>
+
+          <div class="button-stack">
+            <a href="#" class="btn btn-primary" id="googleCalBtn" target="_blank" rel="noopener noreferrer">
+              Simpan ke Google Calendar
+            </a>
+            <button type="button" class="btn btn-outline" id="downloadIcsBtn">
+              Unduh Kalender (.ics)
+            </button>
+          </div>
+        </div>
+
+        <div class="card rundown-card">
+          <h3 class="card-subtitle">Susunan Acara</h3>
+          <ol class="timeline" id="rundownList"></ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- Titik Lokasi & Peta Interaktif -->
+    <section class="section reveal" id="lokasi">
+      <div class="section-heading">
+        <p class="eyebrow">Peta &amp; Petunjuk Arah</p>
+        <h2>Titik Lokasi Acara</h2>
+      </div>
+
+      <div class="card location-card">
+        <div class="map-wrapper">
+          <iframe
+            id="mapIframe"
+            title="Peta titik lokasi acara syukuran rumah"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen
+          ></iframe>
+          <div class="map-badge">
+            <span class="pin-dot" aria-hidden="true"></span>
+            <span id="coordText">-5.1869807, 119.4809808</span>
+          </div>
+        </div>
+
+        <div class="location-details">
+          <div>
+            <h3 class="location-name" id="locationName">Perumahan Royal Spring — Cluster Crystal Spring</h3>
+            <p class="location-address" id="locationAddress"></p>
+            <div class="location-hints">
+              <p><strong>Patokan:</strong> <span id="locationLandmark"></span></p>
+              <p><strong>Parkir:</strong> <span id="locationParking"></span></p>
+            </div>
+          </div>
+
+          <div class="location-actions">
+            <a href="#" class="btn btn-primary" id="gmapsNavBtn" target="_blank" rel="noopener noreferrer">
+              Buka di Google Maps
+            </a>
+            <a href="#" class="btn btn-outline" id="wazeNavBtn" target="_blank" rel="noopener noreferrer">
+              Buka di Waze
+            </a>
+            <button type="button" class="btn btn-subtle" id="copyAddressBtn">Salin Alamat</button>
+            <button type="button" class="btn btn-subtle" id="copyCoordsBtn">Salin Koordinat</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Informasi Tambahan -->
+    <section class="section reveal" id="info">
+      <div class="section-heading">
+        <p class="eyebrow">Informasi Praktis</p>
+        <h2>Catatan untuk Tamu</h2>
+      </div>
+      <div class="notes-grid" id="notesGrid"></div>
+    </section>
+
+    <!-- Amplop Digital (opsional, diatur di config.js) -->
+    <section class="section reveal" id="hadiah" hidden>
+      <div class="card card-centered">
+        <p class="eyebrow">Opsional</p>
+        <h2 id="giftTitle">Tanda Kasih</h2>
+        <p class="body-copy" id="giftDesc"></p>
+        <div class="gift-list" id="giftList"></div>
+      </div>
+    </section>
+
+    <!-- RSVP & Buku Tamu -->
+    <section class="section reveal" id="rsvp">
+      <div class="section-heading">
+        <p class="eyebrow">Konfirmasi Kehadiran</p>
+        <h2>RSVP &amp; Ucapan Doa</h2>
+        <p class="section-lead">
+          Mohon konfirmasi kehadiran Anda sebelum <strong id="rsvpDeadlineText">20 Januari 2027</strong>.
+        </p>
+      </div>
+
+      <div class="rsvp-grid">
+        <form class="card rsvp-form" id="rsvpForm" novalidate>
+          <div class="form-group">
+            <label for="rsvpName">Nama Lengkap</label>
+            <input type="text" id="rsvpName" name="name" placeholder="Contoh: Budi Santoso" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rsvpStatus">Status Kehadiran</label>
+              <select id="rsvpStatus" name="status" required>
+                <option value="Hadir">Hadir</option>
+                <option value="Masih Ragu">Masih Ragu</option>
+                <option value="Tidak Hadir">Maaf, Belum Bisa Hadir</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="rsvpGuests">Jumlah Tamu</label>
+              <input type="number" id="rsvpGuests" name="guests" min="1" max="10" value="1" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="rsvpMessage">Ucapan &amp; Doa</label>
+            <textarea id="rsvpMessage" name="message" rows="4" placeholder="Tuliskan doa atau pesan untuk keluarga kami..."></textarea>
+          </div>
+
+          <p class="form-error" id="formError" role="alert" hidden></p>
+
+          <div class="button-stack">
+            <button type="submit" class="btn btn-primary">Kirim Ucapan &amp; Simpan</button>
+            <button type="button" class="btn btn-outline" id="sendWaBtn">Kirim Konfirmasi via WhatsApp</button>
+          </div>
+
+          <p class="form-note">
+            Catatan: Ucapan yang dikirim tersimpan sementara di browser ini (mode statis). Gunakan tombol WhatsApp agar konfirmasi langsung masuk ke tuan rumah.
+          </p>
+        </form>
+
+        <div class="card wishes-card">
+          <div class="wishes-header">
+            <h3 class="card-subtitle">Doa &amp; Ucapan Tamu</h3>
+            <span class="wishes-count" id="wishesCount">0 ucapan</span>
+          </div>
+          <div class="wishes-stats" id="wishesStats"></div>
+          <ul class="wishes-list" id="wishesList"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bagikan Undangan & Generator Link Tamu -->
+    <section class="section reveal" id="bagikan">
+      <div class="card share-card">
+        <div>
+          <p class="eyebrow">Untuk Tuan Rumah</p>
+          <h3>Buat Link Undangan Personal</h3>
+          <p class="body-copy-sm">
+            Ketik nama tamu untuk membuat tautan unik agar nama mereka tampil otomatis di sampul undangan.
+          </p>
+        </div>
+        <div class="share-controls">
+          <input type="text" id="shareGuestInput" placeholder="Misal: Keluarga Bapak Ahmad" aria-label="Nama tamu untuk tautan undangan" />
+          <button type="button" class="btn btn-primary" id="copyInviteLinkBtn">Salin Tautan</button>
+        </div>
+        <p class="share-preview" id="sharePreview"></p>
+      </div>
+    </section>
+
+    <!-- Penutup -->
+    <footer class="footer section reveal">
+      <div class="card card-centered footer-card">
+        <p class="body-copy" data-field="closing"></p>
+        <p class="salutation closing-salutation" data-field="closingSalutation"></p>
+        <div class="divider" aria-hidden="true"><span></span></div>
+        <p class="footer-label">Hormat kami yang berbahagia,</p>
+        <p class="footer-hosts" data-field="hostClosing"></p>
+        <p class="footer-contact" id="footerContactWrap">
+          Narahubung: <span id="contactPerson"></span> <span id="contactPhoneWrap">(<a id="contactWaLink" href="#" target="_blank" rel="noopener noreferrer"></a>)</span>
+        </p>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Toast Notifikasi -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
