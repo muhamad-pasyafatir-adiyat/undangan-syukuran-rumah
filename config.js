@@ -34,7 +34,7 @@ window.INVITATION_CONFIG = {
   },
 
   location: {
-    heading: "Alamat Rumah Baru Kami",
+    heading: "Alamat Rumah",
     lines: [
       "Perumahan Royal Spring",
       "Cluster Crystal Spring Blok D5 No. 22",

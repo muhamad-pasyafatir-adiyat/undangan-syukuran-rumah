@@ -58,8 +58,13 @@
 
     const waPhone = String(cfg.contact.whatsappNumber || "").replace(/\D/g, "");
     const waLink = byId("waLink");
-    waLink.textContent = cfg.contact.displayPhone;
-    waLink.href = `https://wa.me/${waPhone}`;
+    const waNumber = byId("waNumber");
+    if (waNumber) {
+      waNumber.textContent = cfg.contact.displayPhone;
+    }
+    if (waLink) {
+      waLink.href = `https://wa.me/${waPhone}`;
+    }
 
     if (cfg.audio && cfg.audio.src) {
       const audio = byId("bg-music");
