@@ -46,13 +46,6 @@
     }
   }
 
-  function getGuestNameFromUrl() {
-    const params = new URLSearchParams(window.location.search);
-    const raw = params.get("to") || params.get("nama") || params.get("guest") || "";
-    const cleaned = raw.trim().slice(0, 80);
-    return cleaned || cfg.defaultGuestName;
-  }
-
   function setTextFields() {
     document.title = cfg.meta.pageTitle;
 
@@ -105,13 +98,6 @@
         draftBanner.hidden = true;
         document.body.classList.remove("has-draft-banner");
       });
-    }
-
-    // Nama tamu di sampul & auto-fill RSVP jika datang dari link personal
-    const guestName = getGuestNameFromUrl();
-    qs("#guestName").textContent = guestName;
-    if (guestName !== cfg.defaultGuestName) {
-      qs("#rsvpName").value = guestName;
     }
 
     // Jadwal
@@ -282,29 +268,6 @@
       document.body.removeChild(link);
       URL.revokeObjectURL(url);
       showToast("File kalender (.ics) diunduh.");
-    });
-  }
-
-  function renderRundown() {
-    const list = qs("#rundownList");
-    list.innerHTML = "";
-    cfg.rundown.forEach((item) => {
-      const li = document.createElement("li");
-
-      const time = document.createElement("span");
-      time.className = "tl-time";
-      time.textContent = item.time;
-
-      const title = document.createElement("p");
-      title.className = "tl-title";
-      title.textContent = item.title;
-
-      const desc = document.createElement("p");
-      desc.className = "tl-desc";
-      desc.textContent = item.desc;
-
-      li.append(time, title, desc);
-      list.appendChild(li);
     });
   }
 
@@ -566,41 +529,15 @@
     });
   }
 
-  function setupShareGenerator() {
-    const input = qs("#shareGuestInput");
-    const preview = qs("#sharePreview");
-    const btn = qs("#copyInviteLinkBtn");
-
-    function buildUrl() {
-      const base = window.location.href.split("?")[0].split("#")[0];
-      const name = input.value.trim();
-      if (!name) return base;
-      return `${base}?to=${encodeURIComponent(name)}`;
-    }
-
-    function updatePreview() {
-      preview.textContent = `Pratinjau tautan: ${buildUrl()}`;
-    }
-
-    input.addEventListener("input", updatePreview);
-    btn.addEventListener("click", () => {
-      copyText(buildUrl(), "Tautan undangan personal disalin.");
-    });
-
-    updatePreview();
-  }
-
   function init() {
     setTextFields();
     setupCover();
     setupCountdown();
     setupCalendarButtons();
-    renderRundown();
     setupLocation();
     renderNotes();
     renderDigitalGift();
     setupRsvp();
-    setupShareGenerator();
   }
 
   init();
