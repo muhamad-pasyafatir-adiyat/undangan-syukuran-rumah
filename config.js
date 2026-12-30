@@ -12,12 +12,12 @@ window.INVITATION_CONFIG = {
 
   // Identitas acara & tuan rumah
   meta: {
-    pageTitle: "Undangan Syukuran Rumah — Miftahudin, S.H. & Sufina, S.Pd.",
+    pageTitle: "Undangan Syukuran Rumah — Miftahudin, S.Hi. & Sufinah, S.Pd.",
     labelAtas: "Tasyakuran Rumah Baru",
     headline: "Menempati Rumah Baru dengan Doa & Keberkahan",
-    hostDisplay: "Miftahudin, S.H. & Sufina, S.Pd.",
-    hostFullNames: "Miftahudin, S.H. & Sufina, S.Pd.",
-    hostClosing: "Miftahudin, S.H. & Sufina, S.Pd. beserta Keluarga",
+    hostDisplay: "Miftahudin, S.Hi. & Sufinah, S.Pd.",
+    hostFullNames: "Miftahudin, S.Hi. & Sufinah, S.Pd.",
+    hostClosing: "Miftahudin, S.Hi. & Sufinah, S.Pd. beserta Keluarga",
     // Isi path/URL foto rumah jika ingin menampilkan foto asli
     heroImage: "",
   },
@@ -39,13 +39,13 @@ window.INVITATION_CONFIG = {
 
   // Waktu acara (WITA = +08:00)
   event: {
-    title: "Tasyakuran Rumah Baru — Miftahudin, S.H. & Sufina, S.Pd.",
-    startISO: "2027-01-23T16:00:00+08:00",
+    title: "Tasyakuran Rumah Baru — Miftahudin, S.Hi. & Sufinah, S.Pd.",
+    startISO: "2027-01-23T11:00:00+08:00",
     // Perkiraan selesai untuk kalender & status hitung mundur
-    endISO: "2027-01-23T20:00:00+08:00",
+    endISO: "2027-01-23T15:00:00+08:00",
     dayName: "Sabtu",
     dateText: "23 Januari 2027",
-    timeText: "16.00 WITA – Selesai",
+    timeText: "11.00 WITA – Selesai",
     timezoneLabel: "WITA",
     dressCode: "Busana Muslim / Bebas Rapi & Sopan",
   },
@@ -66,35 +66,11 @@ window.INVITATION_CONFIG = {
       "https://www.google.com/maps/dir//Jl.+Desa+Moncongloe+Lappara+Blok+D5,+RT.1%2FRW.1,+Samata,+Kec.+Somba+Opu,+Kabupaten+Gowa,+Sulawesi+Selatan+92113/@-5.187046,119.4810274,20z/data=!4m18!1m8!3m7!1s0x2dbee3bb6f6feb33:0x41b7f49a2e53234b!2sJl.+Desa+Moncongloe+Lappara+Blok+D5,+RT.1%2FRW.1,+Samata,+Kec.+Somba+Opu,+Kabupaten+Gowa,+Sulawesi+Selatan+92113!3b1!8m2!3d-5.1869807!4d119.4809808!16s%2Fg%2F11w7q18680!4m8!1m0!1m5!1m1!1s0x2dbee3bb6f6feb33:0x41b7f49a2e53234b!2m2!1d119.4809808!2d-5.1869807!3e9!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
   },
 
-  // Rangkaian acara
-  rundown: [
-    {
-      time: "16.00 WITA",
-      title: "Penyambutan Tamu",
-      desc: "Kedatangan keluarga, kerabat, sahabat, dan tetangga sekitar.",
-    },
-    {
-      time: "16.30 WITA",
-      title: "Pembukaan & Doa Bersama",
-      desc: "Sambutan tuan rumah, pembacaan doa syukur, dan dzikir menempati rumah baru.",
-    },
-    {
-      time: "17.15 WITA",
-      title: "Ramah Tamah & Jamuan",
-      desc: "Menikmati hidangan syukuran bersama (menyesuaikan waktu shalat).",
-    },
-    {
-      time: "Selesai",
-      title: "Penutup",
-      desc: "Doa penutup majelis dan ucapan terima kasih kepada para tamu.",
-    },
-  ],
-
   // Kontak RSVP & konfirmasi WhatsApp
   contact: {
     whatsappNumber: "6282291205589",
     displayPhone: "0822-9120-5589",
-    contactPerson: "Miftahudin, S.H. & Sufina, S.Pd.",
+    contactPerson: "Miftahudin, S.Hi. & Sufinah, S.Pd.",
     rsvpDeadline: "20 Januari 2027",
   },
 
@@ -128,14 +104,11 @@ window.INVITATION_CONFIG = {
       {
         bank: "BSI / Bank Lainnya",
         accountNumber: "0000000000",
-        accountHolder: "Miftahudin, S.H.",
+        accountHolder: "Miftahudin, S.Hi.",
       },
     ],
   },
 
   // Dikosongkan agar tidak ada contoh ucapan fiktif saat dibagikan ke tamu asli
   initialWishes: [],
-
-  // Default nama tamu jika URL tidak memiliki parameter ?to=Nama+Tamu
-  defaultGuestName: "Bapak/Ibu/Saudara/i",
 };
