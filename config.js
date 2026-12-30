@@ -1,6 +1,6 @@
 /**
  * =====================================================================
- * KONFIGURASI UNDANGAN TASYAKURAN RUMAH
+ * KONFIGURASI UNDANGAN TASYAKURAN
  * =====================================================================
  * Ubah data di file ini jika ada teks, waktu, alamat, peta, atau
  * musik latar yang ingin disesuaikan.
@@ -8,7 +8,7 @@
 
 window.INVITATION_CONFIG = {
   pageTitle: "Undangan Tasyakuran — Miftahudin, S.HI. & Sufinah, S.Pd.",
-  labelAtas: "Tasyakuran Rumah",
+  labelAtas: "Tasyakuran",
   mainHeading: "Undangan Tasyakuran",
 
   hosts: {
